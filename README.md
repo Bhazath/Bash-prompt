@@ -1,1 +1,1 @@
-# Bash-prompt T
+# Bash-prompt
